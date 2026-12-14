@@ -1,0 +1,30 @@
+CheckScenario /
+GetSTKVersion /
+New / Scenario ATARI_E7_G3_CAD
+SetAnalysisTimePeriod * "1 Jan 2030 00:00:00.000" "3 Mar 2030 00:00:00.000"
+SetEpoch * UseAnalysisStartTime
+Units_SetConnect / Default
+New / */Satellite A2_61d NoDefault
+SetState */Satellite/A2_61d Classical J2Perturbation UseScenarioInterval 10 MeanOfEpoch "1 Jan 2030 00:00:00.000" 7071137.000 0 98.15945820 0 10.68994720 0 "1 Jan 2030 00:00:00.000"
+ExportDataFile */Satellite/A2_61d Ephemeris "{efemerides_temporales}\A2_61d.e" Type STK CoordSys Fixed
+New / */Satellite S2C_61d NoDefault
+SetState */Satellite/S2C_61d Classical J2Perturbation UseScenarioInterval 10 MeanOfEpoch "1 Jan 2030 00:00:00.000" 7164137.000 0 98.62000000 0 78.18994720 0 "1 Jan 2030 00:00:00.000"
+ExportDataFile */Satellite/S2C_61d Ephemeris "{efemerides_temporales}\S2C_61d.e" Type STK CoordSys Fixed
+Unload / *
+New / Scenario ATARI_E7_G3_S1D
+SetAnalysisTimePeriod * "1 Jan 2030 00:00:00.000" "8 Jan 2030 00:00:00.000"
+SetEpoch * UseAnalysisStartTime
+Units_SetConnect / Default
+New / */Satellite A2_7d NoDefault
+SetState */Satellite/A2_7d Classical J2Perturbation UseScenarioInterval 20 MeanOfEpoch "1 Jan 2030 00:00:00.000" 7071137.000 0 98.15945820 0 10.68994720 0 "1 Jan 2030 00:00:00.000"
+ExportDataFile */Satellite/A2_7d Ephemeris "{efemerides_temporales}\A2_7d.e" Type STK CoordSys Fixed
+New / */Satellite S1D_14_7d NoDefault
+SetState */Satellite/S1D_14_7d Classical J2Perturbation UseScenarioInterval 20 MeanOfEpoch "1 Jan 2030 00:00:00.000" 7071137.000 0 98.18000000 0 10.68994720 14 "1 Jan 2030 00:00:00.000"
+ExportDataFile */Satellite/S1D_14_7d Ephemeris "{efemerides_temporales}\S1D_14_7d.e" Type STK CoordSys Fixed
+New / */Satellite S1D_15_7d NoDefault
+SetState */Satellite/S1D_15_7d Classical J2Perturbation UseScenarioInterval 20 MeanOfEpoch "1 Jan 2030 00:00:00.000" 7071137.000 0 98.18000000 0 10.68994720 15 "1 Jan 2030 00:00:00.000"
+ExportDataFile */Satellite/S1D_15_7d Ephemeris "{efemerides_temporales}\S1D_15_7d.e" Type STK CoordSys Fixed
+New / */Satellite S1D_16_7d NoDefault
+SetState */Satellite/S1D_16_7d Classical J2Perturbation UseScenarioInterval 20 MeanOfEpoch "1 Jan 2030 00:00:00.000" 7071137.000 0 98.18000000 0 10.68994720 16 "1 Jan 2030 00:00:00.000"
+ExportDataFile */Satellite/S1D_16_7d Ephemeris "{efemerides_temporales}\S1D_16_7d.e" Type STK CoordSys Fixed
+Unload / *

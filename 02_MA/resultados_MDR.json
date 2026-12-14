@@ -1,0 +1,447 @@
+{
+  "g3": {
+    "masa_kg": {
+      "seca": 2202.6028405283178,
+      "propelente": 326.83627502286714,
+      "lanzamiento": 2529.439115551185
+    },
+    "centro_masas_radial_lanzamiento_mm": 13.912943613772033,
+    "aocs_E13_G3": [
+      {
+        "estado": "Plegado, propulsante lleno (lanzamiento)",
+        "masa_kg": 2529.4,
+        "inercia_principal_max_kgm2": 3704.3652775327105,
+        "momento_Y_gravedad_Nms_dia": -2.6883935547210003,
+        "giro_1deg_120s_par_Nm": 0.017959269663749812,
+        "giro_1deg_120s_pico_Nms": 1.0775561798249886
+      },
+      {
+        "estado": "Plegado, sin propulsante",
+        "masa_kg": 2202.6,
+        "inercia_principal_max_kgm2": 3668.402922457758,
+        "momento_Y_gravedad_Nms_dia": -2.6883935547210003,
+        "giro_1deg_120s_par_Nm": 0.017784919246297253,
+        "giro_1deg_120s_pico_Nms": 1.0670951547778351
+      },
+      {
+        "estado": "Desplegado, propulsante lleno (NOMINAL y SAFE)",
+        "masa_kg": 2529.4,
+        "inercia_principal_max_kgm2": 8788.116504615058,
+        "momento_Y_gravedad_Nms_dia": -2.746836892867109,
+        "giro_1deg_120s_par_Nm": 0.042605991126218955,
+        "giro_1deg_120s_pico_Nms": 2.556359467573137
+      },
+      {
+        "estado": "Desplegado, 230 kg de propulsante (inicio de la retirada)",
+        "masa_kg": 2432.6,
+        "inercia_principal_max_kgm2": 8767.655307430046,
+        "momento_Y_gravedad_Nms_dia": -2.746836892867109,
+        "giro_1deg_120s_par_Nm": 0.042506792442947215,
+        "giro_1deg_120s_pico_Nms": 2.550407546576833
+      },
+      {
+        "estado": "Desplegado, sin propulsante",
+        "masa_kg": 2202.6,
+        "inercia_principal_max_kgm2": 8752.172521483415,
+        "momento_Y_gravedad_Nms_dia": -2.746836892867109,
+        "giro_1deg_120s_par_Nm": 0.04243172977846103,
+        "giro_1deg_120s_pico_Nms": 2.545903786707662
+      },
+      {
+        "estado": "Acoplado, lleno, las dos ORU en sus huecos",
+        "masa_kg": 3629.4,
+        "inercia_principal_max_kgm2": 13302.067869614442,
+        "momento_Y_gravedad_Nms_dia": -3.4189352815473586,
+        "giro_1deg_120s_par_Nm": 0.0644902449023666,
+        "giro_1deg_120s_pico_Nms": 3.8694146941419962
+      },
+      {
+        "estado": "Acoplado, sin propulsante, las dos ORU en sus huecos",
+        "masa_kg": 3302.6,
+        "inercia_principal_max_kgm2": 13027.088106326997,
+        "momento_Y_gravedad_Nms_dia": -3.477378619693468,
+        "giro_1deg_120s_par_Nm": 0.06315710538966646,
+        "giro_1deg_120s_pico_Nms": 3.7894263233799874
+      },
+      {
+        "estado": "Acoplado, lleno, ORU +X en el brazo (x = +2.25 m)",
+        "masa_kg": 3629.4,
+        "inercia_principal_max_kgm2": 13849.57091079452,
+        "momento_Y_gravedad_Nms_dia": 18.818754883047003,
+        "giro_1deg_120s_par_Nm": 0.0671446145504984,
+        "giro_1deg_120s_pico_Nms": 4.028676873029904
+      },
+      {
+        "estado": "Acoplado, lleno, ORU −X en el brazo (x = −2.25 m)",
+        "masa_kg": 3629.4,
+        "inercia_principal_max_kgm2": 13848.935656524875,
+        "momento_Y_gravedad_Nms_dia": -25.65662544614172,
+        "giro_1deg_120s_par_Nm": 0.06714153475088933,
+        "giro_1deg_120s_pico_Nms": 4.02849208505336
+      },
+      {
+        "estado": "Acoplado, lleno, ORU +X ya en el vehículo",
+        "masa_kg": 3629.4,
+        "inercia_principal_max_kgm2": 13433.983156712166,
+        "momento_Y_gravedad_Nms_dia": -28.5495706843741,
+        "giro_1deg_120s_par_Nm": 0.06512978826169129,
+        "giro_1deg_120s_pico_Nms": 3.9077872957014774
+      },
+      {
+        "estado": "Acoplado, lleno, ORU −X ya en el vehículo",
+        "masa_kg": 3629.4,
+        "inercia_principal_max_kgm2": 13434.627453103849,
+        "momento_Y_gravedad_Nms_dia": 21.56559177591411,
+        "giro_1deg_120s_par_Nm": 0.06513291189874507,
+        "giro_1deg_120s_pico_Nms": 3.907974713924704
+      }
+    ],
+    "servicio_72h": {
+      "ORU_en_hueco_Nms": 10.432135859080404,
+      "ORU_en_transferencia_Nms": 85.6487120531223,
+      "max_h_transferencia_solo_gradiente": 14.262035545471061,
+      "reserva_giro_Nms": 4.028676873029904
+    },
+    "dipolo": {
+      "servicio_transferencia": {
+        "requerido_Am2": 84.03478767071675,
+        "hasta_80pct_sin_descarga_h": 7.763980400604963
+      },
+      "safe_en_plano": {
+        "requerido_Am2": 95.56296296296297,
+        "hasta_80pct_sin_descarga_h": 6.827377722657158
+      },
+      "safe_fuera_plano": {
+        "requerido_Am2": 391.85925925925926,
+        "hasta_80pct_sin_descarga_h": 1.6649968809663334
+      }
+    },
+    "SAFE": {
+      "P_separacion_W": 560.16,
+      "P_safe_eclipse_W": 1196.717604,
+      "P_nom_eclipse_W": 2763.3729,
+      "autonomia_eclipse_18p91_min": [
+        57.410886437499094,
+        49.70277155145918
+      ],
+      "autonomia_eclipse_19p4_min": [
+        56.27941422009867,
+        48.72321334171965
+      ],
+      "bateria_1p3h_eclipse_19p4_kWh": [
+        4.859570349603175,
+        5.338279873412699
+      ],
+      "giros_ideales": [
+        {
+          "angulo_deg": 31.59747,
+          "momento_Nms": 29.360000000000003,
+          "giro_min": 5.197841448201346
+        },
+        {
+          "angulo_deg": 31.59747,
+          "momento_Nms": 20,
+          "giro_min": 5.705391245959575
+        },
+        {
+          "angulo_deg": 31.59747,
+          "momento_Nms": 10,
+          "giro_min": 8.91078249191915
+        },
+        {
+          "angulo_deg": 180,
+          "momento_Nms": 29.360000000000003,
+          "giro_min": 18.11917021445838
+        },
+        {
+          "angulo_deg": 180,
+          "momento_Nms": 20,
+          "giro_min": 24.6739018748249
+        },
+        {
+          "angulo_deg": 180,
+          "momento_Nms": 10,
+          "giro_min": 46.8478037496498
+        }
+      ],
+      "e6_irradiancia_minima_utc": "2030-07-05T10:13:27Z",
+      "e6_temporada_eclipse_inicio_fin_utc": [
+        "2030-05-09T08:28:53Z",
+        "2030-08-03T15:29:16Z"
+      ]
+    },
+    "E15_quema_terminal_finita_apogeo": {
+      "masa_inicial_kg": 2258.4815868392284,
+      "dv_comparacion_m_s": 20.760000323861277,
+      "casos_por_empuje_N": {
+        "440": {
+          "duracion_min": 1.7674705176151393,
+          "perigeo_osculante_km": 50.07067533802427
+        },
+        "88": {
+          "duracion_min": 8.837352588075698,
+          "perigeo_osculante_km": 51.74814214649424
+        },
+        "44": {
+          "duracion_min": 17.674705176151395,
+          "perigeo_osculante_km": 56.75537651741132
+        }
+      }
+    },
+    "PD_v0p7": {
+      "latencia_distribucion": {
+        "SAR_p50_h": 1.877061259179486,
+        "SAR_p95_h": 2.845729212591714,
+        "SAR_max_h": 4.1771,
+        "SAR_p95_red_0p25_h": 2.596365915707757,
+        "suma_p95_tramos_h": 3.2949116666666667,
+        "EO_p50_h": 13.85,
+        "EO_p95_h": 21.083333333333332,
+        "EO_max_h": 22.666666666666668
+      },
+      "alertas": {
+        "SAR_p50_h": 0.9749591666666998,
+        "SAR_p95_h": 1.6208317777777552,
+        "SAR_max_h": 2.365519166666652,
+        "SAR_p95_red_0p25_h": 1.3708317777777552,
+        "EO_cola_p50_h": 15.373907638888857,
+        "EO_cola_p95_h": 21.057805833333354,
+        "EO_cola_max_h": 23.23748333333332
+      },
+      "cribado_EO": {
+        "0.05": {
+          "alerta_EO_p95_h": 1.314696388888897,
+          "alerta_EO_max_h": 1.9849197222221928,
+          "alerta_EO_p95_red_0p25_h": 1.064696388888897,
+          "SAR_p95_h": 2.8503263848823974,
+          "EO_p95_h": 23.466666666666665,
+          "q_extra_ORU": 0.015737847222222223,
+          "buffer_max_GB": 1006.1980853040542
+        },
+        "0.10": {
+          "alerta_EO_p95_h": 1.314696388888897,
+          "alerta_EO_max_h": 1.9849197222221928,
+          "alerta_EO_p95_red_0p25_h": 1.064696388888897,
+          "SAR_p95_h": 2.860130725882965,
+          "EO_p95_h": 25.85,
+          "q_extra_ORU": 0.031475694444444445,
+          "buffer_max_GB": 1094.998783220721
+        }
+      },
+      "SEFI_Orin": {
+        "banda_100_200_modulo_8a": 21.3392052676556,
+        "mayor_100_modulo_8a": 32.54689989119026,
+        "mayor_100_ORU_2a": 130.18759956476103,
+        "dias_entre_SEFI_ORU": 5.607292879202876
+      }
+    }
+  },
+  "cierre": {
+    "S2C": {
+      "umbral_GB_dia": 450.0,
+      "volumen_mastil_GB_dia": 0.0,
+      "deficit_ventana_bruta_min": 6.5
+    },
+    "servicio": {
+      "visita_h": 72,
+      "ventana_de_intercambio_SE_h": 48,
+      "limite_Nms": 29.360000000000003,
+      "reserva_giro_Nms": 4.028676873029904,
+      "envolvente_alojada_Nms_dia": 3.477378619693467,
+      "envolvente_transferencia_Nms_dia": 28.549570684374093,
+      "limite_solo_gradiente_h": 14.262035545471068,
+      "reserva_ciclica_de_sensibilidad_Nms": 1.8,
+      "limite_con_reserva_h": 12.539011093179312,
+      "casos": [
+        {
+          "transferencia_h": 0,
+          "envolvente_con_giro_Nms": 14.460812732110307,
+          "saldo_Nms": 14.899187267889696,
+          "saldo_con_reserva_ciclica_Nms": 13.099187267889695,
+          "par_medio_adicional_admisible_uNm": 50.53698791624111
+        },
+        {
+          "transferencia_h": 6,
+          "envolvente_con_giro_Nms": 20.728860748280464,
+          "saldo_Nms": 8.631139251719539,
+          "saldo_con_reserva_ciclica_Nms": 6.831139251719539,
+          "par_medio_adicional_admisible_uNm": 26.354703903238963
+        },
+        {
+          "transferencia_h": 12,
+          "envolvente_con_giro_Nms": 26.99690876445062,
+          "saldo_Nms": 2.3630912355493834,
+          "saldo_con_reserva_ciclica_Nms": 0.5630912355493833,
+          "par_medio_adicional_admisible_uNm": 2.1724198902368186
+        },
+        {
+          "transferencia_h": 14,
+          "envolvente_con_giro_Nms": 29.086258103174004,
+          "saldo_Nms": 0.2737418968259995,
+          "saldo_con_reserva_ciclica_Nms": -1.5262581031740006,
+          "par_medio_adicional_admisible_uNm": 0.0
+        },
+        {
+          "transferencia_h": 48,
+          "envolvente_con_giro_Nms": 64.60519686147155,
+          "saldo_Nms": -35.245196861471555,
+          "saldo_con_reserva_ciclica_Nms": -37.04519686147155,
+          "par_medio_adicional_admisible_uNm": 0.0
+        }
+      ],
+      "pares_de_sensibilidad_Nm": {
+        "arrastre": 0.00017474719689068393,
+        "solar": 0.0005166240706428979,
+        "magnetico": 2.5e-05,
+        "suma": 0.0007163712675335818
+      }
+    },
+    "recuperacion_solar": {
+      "potencias_W": [
+        1196.717604,
+        1382.309604
+      ],
+      "autonomia": [
+        {
+          "eclipse_min": 18.91,
+          "bateria_kWh": 4,
+          "minutos_normal_y_respaldo": [
+            57.410886437499094,
+            49.70277155145918
+          ],
+          "saldo_frente_a_54_min": [
+            3.4108864374990944,
+            -4.297228448540821
+          ]
+        },
+        {
+          "eclipse_min": 18.91,
+          "bateria_kWh": 4.5,
+          "minutos_normal_y_respaldo": [
+            70.04544612765638,
+            60.6409868081912
+          ],
+          "saldo_frente_a_54_min": [
+            16.045446127656376,
+            6.640986808191201
+          ]
+        },
+        {
+          "eclipse_min": 19.4,
+          "bateria_kWh": 4,
+          "minutos_normal_y_respaldo": [
+            56.27941422009867,
+            48.72321334171965
+          ],
+          "saldo_frente_a_54_min": [
+            2.2794142200986727,
+            -5.276786658280351
+          ]
+        },
+        {
+          "eclipse_min": 19.4,
+          "bateria_kWh": 4.5,
+          "minutos_normal_y_respaldo": [
+            68.91397391025595,
+            59.66142859845167
+          ],
+          "saldo_frente_a_54_min": [
+            14.913973910255947,
+            5.661428598451671
+          ]
+        }
+      ],
+      "capacidad_requerida_19p4_kWh": {
+        "0.9": [
+          3.9097944734126977,
+          4.241208759126985
+        ],
+        "1.0": [
+          4.147238442460317,
+          4.5154765376984125
+        ],
+        "1.3": [
+          4.859570349603175,
+          5.338279873412699
+        ]
+      },
+      "tiempo_para_el_resto_de_la_recuperacion": [
+        {
+          "giro_min": 5.197841448201346,
+          "angulo_deg": 31.59747,
+          "momento_Nms": 29.360000000000003,
+          "plazo_resto_normal_min": 48.802158551798655,
+          "plazo_resto_respaldo_min": 43.525371893518304
+        },
+        {
+          "giro_min": 5.705391245959575,
+          "angulo_deg": 31.59747,
+          "momento_Nms": 20,
+          "plazo_resto_normal_min": 48.294608754040425,
+          "plazo_resto_respaldo_min": 43.017822095760074
+        },
+        {
+          "giro_min": 8.91078249191915,
+          "angulo_deg": 31.59747,
+          "momento_Nms": 10,
+          "plazo_resto_normal_min": 45.08921750808085,
+          "plazo_resto_respaldo_min": 39.8124308498005
+        },
+        {
+          "giro_min": 18.11917021445838,
+          "angulo_deg": 180,
+          "momento_Nms": 29.360000000000003,
+          "plazo_resto_normal_min": 35.88082978554162,
+          "plazo_resto_respaldo_min": 30.60404312726127
+        },
+        {
+          "giro_min": 24.6739018748249,
+          "angulo_deg": 180,
+          "momento_Nms": 20,
+          "plazo_resto_normal_min": 29.3260981251751,
+          "plazo_resto_respaldo_min": 24.04931146689475
+        },
+        {
+          "giro_min": 46.8478037496498,
+          "angulo_deg": 180,
+          "momento_Nms": 10,
+          "plazo_resto_normal_min": 7.152196250350201,
+          "plazo_resto_respaldo_min": 1.8754095920698504
+        }
+      ]
+    },
+    "tres_tramos_finitos": {
+      "tramos": [
+        {
+          "masa_inicial_kg": 2432.6028405283178,
+          "apogeo_final_km": 689.6621494932091,
+          "perigeo_final_km": 299.9999999867994,
+          "dv_ms": 108.97951461418516,
+          "tiempo_min": 9.792410383549498,
+          "masa_final_kg": 2312.7770849416265
+        },
+        {
+          "masa_inicial_kg": 2312.7770849416265,
+          "apogeo_final_km": 688.6021280839732,
+          "perigeo_final_km": 119.99999999681394,
+          "dv_ms": 52.44805482199974,
+          "tiempo_min": 4.539322788755931,
+          "masa_final_kg": 2257.231232417919
+        },
+        {
+          "masa_inicial_kg": 2257.231232417919,
+          "apogeo_final_km": 688.5245331005547,
+          "perigeo_final_km": 49.999999998353424,
+          "dv_ms": 20.7848314406597,
+          "tiempo_min": 1.768594746240977,
+          "masa_final_kg": 2235.589655574751
+        }
+      ],
+      "dv_total_ms": 182.2124008768446,
+      "tiempo_min": 16.100327918546405,
+      "consumo_kg": 197.0131849535669,
+      "saldo_dentro_de_199p1_ms": 16.88759912315541,
+      "error_max_paso_1_frente_a_0p5_ms": 1.2803980098397005e-11
+    }
+  }
+}

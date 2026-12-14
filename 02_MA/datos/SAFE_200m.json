@@ -1,0 +1,69 @@
+{
+  "masa_seca_kg": 2202.6028405283178,
+  "CdA_m2": 62,
+  "densidad_kg_m3": 1e-13,
+  "caida_semieje_7d_m": 90.38175929363044,
+  "sesgo_de_diseno_m": 200,
+  "STK": {
+    "version": "STK v11.2.0",
+    "duracion_dias": 7,
+    "paso_s": 20,
+    "replica_G3": {
+      "fase_inicial_deg": 15,
+      "sesgo_semieje_m": -180,
+      "min_separacion_km": 1676.4824364012861,
+      "fase_final_deg": 13.616336079137414,
+      "delta_v_retorno_10d_m_s": 0.22732581776192715
+    },
+    "casos": [
+      {
+        "fase_inicial_deg": 14,
+        "sesgo_semieje_m": -200,
+        "min_separacion_km": 1534.7798096639397,
+        "fase_final_deg": 12.460678006741944,
+        "delta_v_retorno_10d_m_s": 0.3480007094622671
+      },
+      {
+        "fase_inicial_deg": 14,
+        "sesgo_semieje_m": 200,
+        "min_separacion_km": 1723.5340319360891,
+        "fase_final_deg": 15.573632289987122,
+        "delta_v_retorno_10d_m_s": 0.1608030907323096
+      },
+      {
+        "fase_inicial_deg": 15,
+        "sesgo_semieje_m": -200,
+        "min_separacion_km": 1657.4037597375177,
+        "fase_final_deg": 13.46067793362358,
+        "delta_v_retorno_10d_m_s": 0.25276722612835
+      },
+      {
+        "fase_inicial_deg": 15,
+        "sesgo_semieje_m": 200,
+        "min_separacion_km": 1845.9632904409443,
+        "fase_final_deg": 16.573632228162854,
+        "delta_v_retorno_10d_m_s": 0.2560271752612026
+      },
+      {
+        "fase_inicial_deg": 16,
+        "sesgo_semieje_m": -200,
+        "min_separacion_km": 1779.9014932757245,
+        "fase_final_deg": 14.46067786313949,
+        "delta_v_retorno_10d_m_s": 0.15753676230546448
+      },
+      {
+        "fase_inicial_deg": 16,
+        "sesgo_semieje_m": 200,
+        "min_separacion_km": 1968.2519717915843,
+        "fase_final_deg": 17.57363216969672,
+        "delta_v_retorno_10d_m_s": 0.3512482408239264
+      }
+    ],
+    "separacion_min_km": 1534.7798096639397,
+    "fase_final_intervalo_deg": [
+      12.460678006741944,
+      17.57363216969672
+    ],
+    "delta_v_max_retorno_m_s": 0.3512482408239264
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "masa_seca_prop_lanz_kg": [
+    2202.6028405283178,
+    326.83627502286714,
+    2529.439115551185
+  ],
+  "eclipse_min": 18.91,
+  "potencia_sep_nom_ecl_safe_ecl_W": [
+    560.16,
+    2763.3729,
+    1196.717604
+  ],
+  "calentador_PL_TCS_HHL_W": 60
+}

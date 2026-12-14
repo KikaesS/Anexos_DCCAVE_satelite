@@ -1,0 +1,26 @@
+[
+  {
+    "producto": "SAR",
+    "paso_s": 30,
+    "latencia_p50_h": 2.0416666666666665,
+    "latencia_p95_h": 2.7416666666666667,
+    "latencia_max_h": 3.625,
+    "limite_h": 3.0,
+    "total": 172799,
+    "completos": 172595,
+    "censurados": 204,
+    "completos_sobre_limite": 3109
+  },
+  {
+    "producto": "EO",
+    "paso_s": 30,
+    "latencia_p50_h": 15.425,
+    "latencia_p95_h": 21.116666666666667,
+    "latencia_max_h": 23.258333333333333,
+    "limite_h": 24.0,
+    "total": 18506,
+    "completos": 18249,
+    "censurados": 257,
+    "completos_sobre_limite": 0
+  }
+]

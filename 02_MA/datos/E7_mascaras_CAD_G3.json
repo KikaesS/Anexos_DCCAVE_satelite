@@ -1,0 +1,81 @@
+{
+  "sha256_CAD": "0b800b6f0938fae4789ea55d25a6c4081a2f334ccd4f693ab4b9f9ac8dd5c080",
+  "configuracion": "CAD G3 desplegado, A2 en nadir LVLH sin guiñada; centro de tapa como proxy",
+  "S2C_60d_STK": {
+    "replica_E7_sin_mascara": {
+      "contacto_bruto_h_dia": 2.991527777777778,
+      "contacto_util_h_dia": 2.5219444444444443,
+      "ventana_bruta_max_min": 26.666666666666668,
+      "ventanas_utiles": 528,
+      "entregado_pct": 31.358436668195978,
+      "entregado_GB": 28222.593001376383,
+      "desborde_GB": 51577.40699862344,
+      "caducidad_GB": 10200.000000000186
+    },
+    "hemisferio_sin_malla": {
+      "contacto_bruto_h_dia": 0.09412037037037037,
+      "contacto_util_h_dia": 0.0,
+      "ventana_bruta_max_min": 4.5,
+      "ventanas_utiles": 0,
+      "entregado_pct": 0.0,
+      "entregado_GB": 0.0,
+      "desborde_GB": 72875.80870509325,
+      "caducidad_GB": 17124.191294906766
+    },
+    "STL_radio_0_mm": {
+      "contacto_bruto_h_dia": 0.09412037037037037,
+      "contacto_util_h_dia": 0.0,
+      "ventana_bruta_max_min": 4.5,
+      "ventanas_utiles": 0,
+      "entregado_pct": 0.0,
+      "entregado_GB": 0.0,
+      "desborde_GB": 72875.80870509325,
+      "caducidad_GB": 17124.191294906766,
+      "muestras_ocultas_61d": 0,
+      "piezas": {}
+    },
+    "STL_radio_70_mm": {
+      "contacto_bruto_h_dia": 0.09300925925925926,
+      "contacto_util_h_dia": 0.0,
+      "ventana_bruta_max_min": 4.5,
+      "ventanas_utiles": 0,
+      "entregado_pct": 0.0,
+      "entregado_GB": 0.0,
+      "desborde_GB": 72875.80870509325,
+      "caducidad_GB": 17124.191294906766,
+      "muestras_ocultas_61d": 27,
+      "piezas": {
+        "ATARI-COM-101": 27
+      }
+    }
+  },
+  "S1D_7d_STK": [
+    {
+      "fase_deg": 14,
+      "visibilidad_mastil_pct": 100.0,
+      "margen_ATARI_min_deg": 2.99138269385205,
+      "depresion_S1D_max_deg": 7.0086060879838055,
+      "alcance_max_km": 1725.6180276653552,
+      "seguimiento_ATARI_max_deg_s": 0.00011579064577844603,
+      "piezas": {}
+    },
+    {
+      "fase_deg": 15,
+      "visibilidad_mastil_pct": 100.0,
+      "margen_ATARI_min_deg": 2.4913858460709077,
+      "depresion_S1D_max_deg": 7.508606056109254,
+      "alcance_max_km": 1848.043207002631,
+      "seguimiento_ATARI_max_deg_s": 0.00010811683600757716,
+      "piezas": {}
+    },
+    {
+      "fase_deg": 16,
+      "visibilidad_mastil_pct": 100.0,
+      "margen_ATARI_min_deg": 1.9913884613135846,
+      "depresion_S1D_max_deg": 8.008606028150181,
+      "alcance_max_km": 1970.3276516697983,
+      "seguimiento_ATARI_max_deg_s": 0.00010140239700115924,
+      "piezas": {}
+    }
+  ]
+}
