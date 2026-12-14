@@ -1,0 +1,37 @@
+﻿concepto,valor,unidad,fuente
+Consumo NOMINAL Sol / eclipse,2711 / 2763,W,C21 v3.4 tabla 1
+Consumo DEGRADADO Sol / eclipse,2640 / 2713,W,C21 v3.4 tabla 1
+Consumo SERVICIO Sol / eclipse,2604 / 2697,W,C21 v3.4 tabla 1
+Consumo SAFE nadir Sol / eclipse,1038 / 1197,W,C21 v3.4 tabla 1
+Consumo SAFE +Y al Sol Sol / eclipse,1017 / 1176,W,C21 v3.4 §1
+Consumo SEPARACION,560,W,C21 v3.4 tabla 1
+Margen alas NOMINAL (dimensiona),+23.3,%,C21 v3.4 tabla 4
+Margen alas DEGRADADO,+26.4,%,C21 v3.4 tabla 4
+Margen alas SERVICIO,+27.9,%,C21 v3.4 tabla 4
+Energia eclipse mas largo NOMINAL / DEGRADADO / SERVICIO,871 / 855 / 850,Wh,C21 v3.4
+Sobrante continuo alas NOMINAL / DEGRADADO / SERVICIO,635 / 700 / 732,W,c21_potencia_v8_salida.txt
+Sobrante en eclipse bateria 4.0 kWh NOMINAL / DEGRADADO / SERVICIO,1234 / 1285 / 1301,W,c21_potencia_v8_salida.txt
+Sobrante en eclipse con -20 % capacidad NOMINAL / DEGRADADO / SERVICIO,435 / 485 / 501,W,C [0.35*0.9*3200 Wh/(18.91/60 h) - consumo en eclipse de C21 v3.4]
+Holgura calentadores/AOCS en NOMINAL (+10 %),250 CBE / 330 con margenes,W,C21 v3.4 §2
+Holgura calentadores/AOCS en DEGRADADO (+10 %),299,W CBE,C21 v3.4 §2
+Bateria instalada,4.0,kWh,D6 [U]
+Bateria necesaria con -20 % capacidad,3.46,kWh,C21 v3.4 §3
+Autonomia SAFE sin Sol (con LCT a 2x10 W y PL-TCS-HHL dentro),0.96,h,C21 v3.4 §3 (0.957; por debajo del liston de 1.0 h)
+Autonomia SAFE sin Sol sin LCT,0.98,h,C21 v3.4 §3
+Autonomia SAFE averia regulador bateria con respaldo,0.83,h,C21 v3.4 §5
+Autonomia SAFE sin Sol con PL-TCS-HTR al 100 %,0.897,h,C21 v3.4 §3 y §10 (por debajo de 0.9 h)
+PL-TCS-HHL calentador del hueco libre (SAFE y SERVICIO),60 CBE / 86.4 con margenes,W,[U 12-dic «Volver a la fila»]; SE-01 v3 n.º 37
+PL-TCS-HTR calentadores de las ORU y el lazo (fila aparte de PL-TCS-HHL),300,W,[H]
+Calentadores instalados C29 (PF-TCS-HTR-G + PF-TCS-REG),182,W,C29 v2.2
+PF-TCS-HTR hoja (se mantiene),200,W,[U 11-dic]
+Calentadores totales de plataforma,382,W,C21 v3.4
+Regulador potencia CBE en frio,20,W,C29 v2.2 / C21 v3.4 PF-TCS-REG
+Regulador masa CBE / con madurez 0.2,5.4 / 6.5,kg,C21 v3.4 tabla 2
+Regulador masa en lanzamiento,8.9,kg,RID masa nota 11-dic
+Respaldo bateria / PCDU / doble averia,170 / 70 / 240,W,C29 v2.2 [U]; cada uno cabe en los 200 W de PF-TCS-HTR y la doble averia no es caso de diseño [SE-01 v3 n.º 37]
+Parche HDRM ala en lanzamiento,0.43,kg,C28 v1.4 D-C28-9
+Anillo de interfaz 1194 CBE,15.83,kg,C30
+Variacion anillo (18.60 a 15.83 CBE) en lanzamiento,-4,kg,E17 v5.5
+Masa en lanzamiento de referencia (2202.6 kg seco con margenes + 326.8 kg propulsante),2529,kg,SE hoja v1.2; SE-01 v3 n.º 4
+Cadena de masa de SE (hoja v1.1 > tabla 4 E17 > tabla 4b > calentadores con MLI > cara -Y > madurez 19 equipos),2453 > 2469 > 2474 > 2482 > 2517 > 2529,kg,SE hoja v1.2
+Cota de masa (lo abierto),2694,kg,C (2529 + 60 propulsion + 92 persianas en vez de tubos + 13 magnetopares); unas 2.7 t

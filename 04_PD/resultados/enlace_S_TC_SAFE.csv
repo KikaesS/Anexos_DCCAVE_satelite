@@ -1,0 +1,17 @@
+﻿Concepto;Valor;Unidad
+Frecuencia;2.050;GHz
+Potencia RF;60.0;dBW
+Pérdidas en transmisión;-0.0;dB
+Ganancia de antena (Tx);0.0;dBi
+PIRE;60.0;dBW
+Elevación mínima;5;°
+Distancia;2547;km
+Pérdida de espacio libre;-166.8;dB
+Pérdidas de propagación y apuntamiento;-1.5;dB
+G/T del receptor;-37.0;dB/K
+Constante de Boltzmann;228.6;dBW/K/Hz
+C/N0;83.3;dBHz
+Tasa binaria;48.1;dBHz
+Eb/N0 recibido;35.2;dB
+Eb/N0 necesario (con pérdida de implementación);9.6;dB
+Margen;25.6;dB

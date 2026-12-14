@@ -1,0 +1,12 @@
+﻿estado,m_kg,x_m,y_m,z_m,Ixx_kgm2,Iyy_kgm2,Izz_kgm2,Ixy_kgm2,Ixz_kgm2,Iyz_kgm2
+"Plegado, propulsante lleno (lanzamiento)",2529.4,-0.0006,0.0139,-0.1133,3158.4,3595.0,3191.0,-32.1,9.2,235.4
+"Plegado, sin propulsante",2202.6,-0.0007,0.0160,-0.1331,3123.6,3560.2,3152.5,-32.1,9.2,234.7
+"Desplegado, propulsante lleno (NOMINAL y SAFE)",2529.4,-0.0013,0.0149,-0.1133,3182.6,8675.7,8295.9,-30.9,9.4,235.1
+"Desplegado, 230 kg de propulsante (inicio de la retirada)",2432.6,-0.0014,0.0155,-0.1266,3162.0,8655.2,8277.7,-30.9,9.4,234.6
+"Desplegado, sin propulsante",2202.6,-0.0015,0.0171,-0.1331,3147.7,8641.0,8257.4,-30.9,9.4,234.4
+"Acoplado, lleno, las dos ORU en sus huecos",3629.4,-0.0009,0.0104,-0.8094,7799.4,13292.4,8708.6,-30.9,11.7,208.9
+"Acoplado, sin propulsante, las dos ORU en sus huecos",3302.6,-0.0010,0.0114,-0.8915,7524.1,13017.2,8670.1,-30.9,11.9,205.8
+"Acoplado, lleno, ORU +X en el brazo (x = +2.25 m)",3629.4,0.0447,0.0104,-0.8094,7799.4,13839.9,9256.1,-29.2,-64.4,208.9
+"Acoplado, lleno, ORU −X en el brazo (x = −2.25 m)",3629.4,-0.0465,0.0104,-0.8094,7799.4,13839.3,9255.5,-32.6,87.8,208.9
+"Acoplado, lleno, ORU +X ya en el vehículo",3629.4,-0.0445,0.0104,-0.8911,8113.7,13425.2,8527.1,-32.5,97.7,205.8
+"Acoplado, lleno, ORU −X ya en el vehículo",3629.4,0.0427,0.0104,-0.8911,8113.7,13425.8,8527.7,-29.2,-73.8,205.8

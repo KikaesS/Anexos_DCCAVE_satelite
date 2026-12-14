@@ -1,0 +1,86 @@
+> GetSTKVersion /
+b'ACK'
+GETSTKVERSION 11
+STK v11.2.0
+> CheckScenario /
+b'ACK'
+CHECKSCENARIO 1
+0
+> New / Scenario ATARI_MA_Cierre_SAFE
+b'ACK'
+> SetAnalysisTimePeriod * "1 Jan 2030 00:00:00.000" "8 Jan 2030 00:00:00.000"
+b'ACK'
+> SetEpoch * UseAnalysisStartTime
+b'ACK'
+> Units_SetConnect / Default
+b'ACK'
+> New / */Satellite S1D NoDefault
+b'ACK'
+> SetState */Satellite/S1D Classical J2Perturbation UseScenarioInterval 20 MeanOfEpoch "1 Jan 2030 00:00:00.000" 7071137.000 0 98.18000000 0 10.68994720 0 "1 Jan 2030 00:00:00.000"
+b'ACK'
+> SetConstraint */Satellite/S1D LineOfSight On
+b'ACK'
+> ExportDataFile */Satellite/S1D Ephemeris "{efemerides_temporales}\S1D.e" Type STK CoordSys Fixed
+b'ACK'
+> New / */Satellite A2_0 NoDefault
+b'ACK'
+> SetState */Satellite/A2_0 Classical J2Perturbation UseScenarioInterval 20 MeanOfEpoch "1 Jan 2030 00:00:00.000" 7070957.000 0 98.15945820 0 10.68994720 -15 "1 Jan 2030 00:00:00.000"
+b'ACK'
+> SetConstraint */Satellite/A2_0 LineOfSight On
+b'ACK'
+> ExportDataFile */Satellite/A2_0 Ephemeris "{efemerides_temporales}\A2_0.e" Type STK CoordSys Fixed
+b'ACK'
+> New / */Satellite A2_1 NoDefault
+b'ACK'
+> SetState */Satellite/A2_1 Classical J2Perturbation UseScenarioInterval 20 MeanOfEpoch "1 Jan 2030 00:00:00.000" 7070937.000 0 98.15945820 0 10.68994720 -14 "1 Jan 2030 00:00:00.000"
+b'ACK'
+> SetConstraint */Satellite/A2_1 LineOfSight On
+b'ACK'
+> ExportDataFile */Satellite/A2_1 Ephemeris "{efemerides_temporales}\A2_1.e" Type STK CoordSys Fixed
+b'ACK'
+> New / */Satellite A2_2 NoDefault
+b'ACK'
+> SetState */Satellite/A2_2 Classical J2Perturbation UseScenarioInterval 20 MeanOfEpoch "1 Jan 2030 00:00:00.000" 7071337.000 0 98.15945820 0 10.68994720 -14 "1 Jan 2030 00:00:00.000"
+b'ACK'
+> SetConstraint */Satellite/A2_2 LineOfSight On
+b'ACK'
+> ExportDataFile */Satellite/A2_2 Ephemeris "{efemerides_temporales}\A2_2.e" Type STK CoordSys Fixed
+b'ACK'
+> New / */Satellite A2_3 NoDefault
+b'ACK'
+> SetState */Satellite/A2_3 Classical J2Perturbation UseScenarioInterval 20 MeanOfEpoch "1 Jan 2030 00:00:00.000" 7070937.000 0 98.15945820 0 10.68994720 -15 "1 Jan 2030 00:00:00.000"
+b'ACK'
+> SetConstraint */Satellite/A2_3 LineOfSight On
+b'ACK'
+> ExportDataFile */Satellite/A2_3 Ephemeris "{efemerides_temporales}\A2_3.e" Type STK CoordSys Fixed
+b'ACK'
+> New / */Satellite A2_4 NoDefault
+b'ACK'
+> SetState */Satellite/A2_4 Classical J2Perturbation UseScenarioInterval 20 MeanOfEpoch "1 Jan 2030 00:00:00.000" 7071337.000 0 98.15945820 0 10.68994720 -15 "1 Jan 2030 00:00:00.000"
+b'ACK'
+> SetConstraint */Satellite/A2_4 LineOfSight On
+b'ACK'
+> ExportDataFile */Satellite/A2_4 Ephemeris "{efemerides_temporales}\A2_4.e" Type STK CoordSys Fixed
+b'ACK'
+> New / */Satellite A2_5 NoDefault
+b'ACK'
+> SetState */Satellite/A2_5 Classical J2Perturbation UseScenarioInterval 20 MeanOfEpoch "1 Jan 2030 00:00:00.000" 7070937.000 0 98.15945820 0 10.68994720 -16 "1 Jan 2030 00:00:00.000"
+b'ACK'
+> SetConstraint */Satellite/A2_5 LineOfSight On
+b'ACK'
+> ExportDataFile */Satellite/A2_5 Ephemeris "{efemerides_temporales}\A2_5.e" Type STK CoordSys Fixed
+b'ACK'
+> New / */Satellite A2_6 NoDefault
+b'ACK'
+> SetState */Satellite/A2_6 Classical J2Perturbation UseScenarioInterval 20 MeanOfEpoch "1 Jan 2030 00:00:00.000" 7071337.000 0 98.15945820 0 10.68994720 -16 "1 Jan 2030 00:00:00.000"
+b'ACK'
+> SetConstraint */Satellite/A2_6 LineOfSight On
+b'ACK'
+> ExportDataFile */Satellite/A2_6 Ephemeris "{efemerides_temporales}\A2_6.e" Type STK CoordSys Fixed
+b'ACK'
+> Unload / *
+b'ACK'
+> CheckScenario /
+b'ACK'
+CHECKSCENARIO 1
+0
